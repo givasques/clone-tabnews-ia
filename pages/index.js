@@ -6,8 +6,7 @@ function Home({ totalContents }) {
   return (
     <main
       style={{
-        fontFamily:
-          'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif',
+        fontFamily: 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif',
         minHeight: "100vh",
         margin: 0,
         padding: "24px",
@@ -57,7 +56,9 @@ function Home({ totalContents }) {
         <div style={{ fontSize: "3rem", fontWeight: 800, color: "#ffffff" }}>
           {totalContents}
         </div>
-        <div style={{ fontSize: "0.95rem", color: "#8b949e", marginTop: "4px" }}>
+        <div
+          style={{ fontSize: "0.95rem", color: "#8b949e", marginTop: "4px" }}
+        >
           conteúdos publicados no TabNews
         </div>
       </div>

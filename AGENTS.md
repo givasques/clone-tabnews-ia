@@ -14,6 +14,9 @@ As versões das dependências ficam fixas no `package.json`, sem `^` nem `~`. In
 
 - `npm install`: instala as dependências
 - `npm run dev`: sobe o servidor de desenvolvimento em http://localhost:3000
+- `npm run lint`: roda o ESLint no projeto
+- `npm run format`: formata os arquivos com o Prettier
+- `npm run format:check`: verifica se os arquivos estão formatados
 
 ## Ambiente de desenvolvimento
 
