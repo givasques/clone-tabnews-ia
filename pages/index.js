@@ -29,7 +29,7 @@ function Home({ totalContents }) {
           margin: "0 0 16px",
         }}
       >
-        Página em construção
+        Página pronta
       </h1>
       <p
         style={{
