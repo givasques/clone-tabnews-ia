@@ -15,6 +15,8 @@ async function waitForServer() {
 }
 
 export async function setup() {
+  process.loadEnvFile(".env.development");
+
   const server = spawn("next", ["start", "-p", String(port)], {
     stdio: "ignore",
   });
